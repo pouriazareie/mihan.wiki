@@ -1,0 +1,22 @@
+<pre><code>
+1) hazfe code e ijade extension ghabl az ijad ghalebe e chatroom 
+
+ file (js/prepare.js) ====>  //extensions: {},
+ 
+ 
+2) hazfe code ezaf kardane extension  ba url va bad az ijade ghalebe chatroom
+
+file(config/config.js) ====>
+// var init_extensions="screenmsg,like,games,youtube,fan,twitter";
+
+
+
+3)hazf extensions folder ya taghire name folder
+
+folder (extensions) ====>  extensions.bak
+
+
+
+4)bardashtane tik e extension haye gheyre zarori mesle youtube(az nazare man hjamashon ghere zarori hastand)
+
+vord be admin panel(serach :youtube)</code></pre>
